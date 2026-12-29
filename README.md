@@ -35,9 +35,41 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			<img alt="Response time graph" src="https://github.com/Milos5611/counter-view/raw/master/graph/278571140/small/year.png" height="20"> 64
 		</td>
 	</tr>
+	<tr>
+		<td>
+			<a href="https://github.com/Milos5611/counter-view/tree/master/readme/1451403711/year.md">
+				hoply
+			</a>
+		</td>
+		<td>
+			2026/12/26 12:00 AM UTC
+		</td>
+		<td>
+			7
+		</td>
+		<td>
+			<img alt="Response time graph" src="https://github.com/Milos5611/counter-view/raw/master/graph/1451403711/small/year.png" height="20"> 10
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="https://github.com/Milos5611/counter-view/tree/master/readme/289281897/year.md">
+				pac
+			</a>
+		</td>
+		<td>
+			2026/12/26 12:00 AM UTC
+		</td>
+		<td>
+			7
+		</td>
+		<td>
+			<img alt="Response time graph" src="https://github.com/Milos5611/counter-view/raw/master/graph/289281897/small/year.png" height="20"> 7
+		</td>
+	</tr>
 </table>
 
-<small><i>Last updated on 2026/12/29 1:30 AM UTC</i></small>
+<small><i>Last updated on 2026/12/29 8:44 AM UTC</i></small>
 
 ## ✂️Copy and 📋 Paste
 ### Total Views Badge
